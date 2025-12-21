@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nitin Chaudhary - Professional Graphic Designer specializing in branding, social media design, and video editing">
+    <meta name="keywords" content="Graphic Designer, Branding, Video Editing, Photography, Creative Professional">
+    <title>Nitin Chaudhary - Graphic Designer & Creative Professional</title>
+    <link rel="stylesheet" href="Portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader">
+            <span class="loader-text">NC</span>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-progress" id="navProgress"></div>
+        <div class="nav-container">
+            <div class="logo-container">
+                <a href="#home" class="logo">
+                    <span class="logo-text">NC</span>
+                    <span class="logo-dot"></span>
+                </a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link" data-text="Home">Home</a>
+                <a href="#about" class="nav-link" data-text="About">About</a>
+                <a href="#services" class="nav-link" data-text="Services">Services</a>
+                <a href="#portfolio" class="nav-link" data-text="Portfolio">Portfolio</a>
+                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="text-container">
+                <div class="greeting-wrapper">
+                    <span class="line"></span>
+                    <span class="greeting">Welcome to my portfolio</span>
+                </div>
+                <h1 class="title">
+                    <span class="title-line">I'm</span>
+                    <span class="highlight">Nitin Chaudhary</span>
+                </h1>
+                <h2 class="subtitle">
+                    <span class="static-text">I'm a</span>
+                    <span class="dynamic-wrapper">
+                        <span class="dynamic-text" id="dynamicText">Graphic Designer</span>
+                        <span class="typing-cursor">|</span>
+                    </span>
+                </h2>
+                <p class="description">Creative and detail-oriented designer with hands-on experience in branding, social media design, digital content creation, and video editing. Passionate about capturing and crafting visuals that tell compelling brand stories.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span class="btn-text">Get In Touch</span>
+                        <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a href="#portfolio" class="btn btn-secondary">
+                        <span class="btn-text">View My Work</span>
+                        <span class="btn-icon"><i class="fas fa-briefcase"></i></span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects Done</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-frame">
+                    <div class="frame-border"></div>
+                    <div class="frame-corner corner-tl"></div>
+                    <div class="frame-corner corner-tr"></div>
+                    <div class="frame-corner corner-bl"></div>
+                    <div class="frame-corner corner-br"></div>
+                    <div class="image-wrapper">
+                        <img src="IMG_2192.JPG" alt="Nitin Chaudhary - Graphic Designer" class="profile-img">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="floating-elements">
+                    <div class="float-item float-1">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="float-item float-2">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="float-item float-3">
+                        <i class="fas fa-video"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+            <span class="scroll-text">Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get To Know Me</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-desc">Passionate about creating visual experiences that inspire and connect</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <div class="about-intro">
+                        <h3>Who I Am</h3>
+                        <p>I'm a passionate graphic designer and creative professional with a keen eye for detail and a commitment to delivering visually stunning and purposeful designs. With expertise in multiple design disciplines, I bring ideas to life across various platforms.</p>
+                    </div>
+                    <div class="about-skills">
+                        <h3>What I Do</h3>
+                        <ul class="skills-list">
+                            <li class="skill-item">
+                                <span class="skill-icon"><i class="fas fa-crown"></i></span>
+                                <div class="skill-content">
+                                    <strong>Branding & Identity Design</strong>
+                                    <span>Logo design, brand guidelines, visual identity systems</span>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-icon"><i class="fas fa-hashtag"></i></span>
+                                <div class="skill-content">
+                                    <strong>Social Media Design</strong>
+                                    <span>Posts, stories, graphics, and content creation</span>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-icon"><i class="fas fa-layer-group"></i></span>
+                                <div class="skill-content">
+                                    <strong>Digital Content Creation</strong>
+                                    <span>Web design, digital assets, and marketing materials</span>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-icon"><i class="fas fa-film"></i></span>
+                                <div class="skill-content">
+                                    <strong>Video Editing</strong>
+                                    <span>Reels, promotional videos, motion graphics</span>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-icon"><i class="fas fa-camera-retro"></i></span>
+                                <div class="skill-content">
+                                    <strong>Photography</strong>
+                                    <span>Visual storytelling and brand photography</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-stats reveal-right">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h4>Design Skills</h4>
+                            <p>Adobe Creative Suite, Figma, Canva, Photoshop, Illustrator, Premiere Pro</p>
+                        </div>
+                        <div class="stat-number">01</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h4>Specializations</h4>
+                            <p>Brand Design, Social Media, Video Editing, Motion Graphics, Photography</p>
+                        </div>
+                        <div class="stat-number">02</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h4>Approach</h4>
+                            <p>Adaptable, quick to learn, detail-oriented, and client-focused problem solver</p>
+                        </div>
+                        <div class="stat-number">03</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Offer</span>
+                <h2 class="section-title">My Services</h2>
+                <p class="section-desc">Professional creative solutions tailored to your brand needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Branding & Design</h3>
+                    <p>Complete brand identity solutions including logo design, color palettes, typography, and brand guidelines for cohesive visual communication.</p>
+                    <a href="#contact" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Social Media Design</h3>
+                    <p>Eye-catching social media graphics, posts, and stories optimized for various platforms to boost engagement and brand presence.</p>
+                    <a href="#contact" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Editing</h3>
+                    <p>Professional video editing, reels, and promotional videos with motion graphics and effects to captivate your audience.</p>
+                    <a href="#contact" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Visual storytelling through photography that captures your brand essence and supports your marketing narrative.</p>
+                    <a href="#contact" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-number">05</div>
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Creative Consulting</h3>
+                    <p>Strategic creative direction and consulting to elevate your brand vision and achieve your marketing objectives.</p>
+                    <a href="#contact" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-desc">Showcase of recent projects and creative endeavors</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="IMG_2192.JPG" alt="Brand Identity Design Project">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="portfolio-category">Branding</span>
+                                <h4>Brand Identity Design</h4>
+                                <p>Complete branding package with logo and guidelines</p>
+                                <a href="#" class="portfolio-link">
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="social">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&h=450&fit=crop" alt="Social Media Campaign">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="portfolio-category">Social Media</span>
+                                <h4>Social Media Campaign</h4>
+                                <p>Cohesive social media graphics and strategy</p>
+                                <a href="#" class="portfolio-link">
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=450&fit=crop" alt="Video Production">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="portfolio-category">Video</span>
+                                <h4>Video Production</h4>
+                                <p>Professional video editing and motion graphics</p>
+                                <a href="#" class="portfolio-link">
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=450&fit=crop" alt="Logo Design">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="portfolio-category">Branding</span>
+                                <h4>Logo Design</h4>
+                                <p>Modern minimalist logo concepts</p>
+                                <a href="#" class="portfolio-link">
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="social">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=600&h=450&fit=crop" alt="Digital Marketing">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="portfolio-category">Social Media</span>
+                                <h4>Digital Marketing</h4>
+                                <p>Creative campaign visuals</p>
+                                <a href="#" class="portfolio-link">
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&h=450&fit=crop" alt="Motion Graphics">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <span class="portfolio-category">Video</span>
+                                <h4>Motion Graphics</h4>
+                                <p>Animated brand elements</p>
+                                <a href="#" class="portfolio-link">
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-desc">Have a project in mind? I'd love to hear from you</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email Me</h4>
+                        <p>nitinchy444@gmail.com</p>
+                        <a href="mailto:nitinchy444@gmail.com" class="contact-link">Send Email</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Call Me</h4>
+                        <p>+977 9823495161</p>
+                        <a href="tel:+9779823495161" class="contact-link">Make a Call</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Location</h4>
+                        <p>Sadobato, Lalitpur, Nepal</p>
+                        <a href="https://maps.google.com/?q=Sadobato,Lalitpur,Nepal" target="_blank" class="contact-link">Get Directions</a>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <a href="mailto:nitinchy444@gmail.com" class="contact-btn">
+                        <span class="btn-content">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Start a Project</span>
+                        </span>
+                        <span class="btn-bg"></span>
+                    </a>
+                    <p class="cta-note">Looking forward to creating something amazing together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section footer-brand">
+                        <a href="#home" class="footer-logo">NC<span>.</span></a>
+                        <p>Graphic Designer & Creative Professional crafting visual stories that inspire and connect.</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Behance" class="social-icon"><i class="fab fa-behance"></i></a>
+                            <a href="#" aria-label="Dribbble" class="social-icon"><i class="fab fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                            <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Branding</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Social Media</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Video Editing</a></li>
+                            <li><a href="#services"><i class="fas fa-chevron-right"></i> Photography</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to get updates on my latest projects and design tips.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Nitin Chaudhary. All rights reserved. | Crafted with <i class="fas fa-heart"></i> by Nitin</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
